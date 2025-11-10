@@ -1,0 +1,44 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>&&&&</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="matrix"><canvas id="matrixCanvas"></canvas></div>
+<div class="wrap">
+    <div class="card">
+        <p class="lead">Нажми кнопку — откроется терминал с имитацией "взлома": логи, прогресс и приятные зеленые огоньки. Это — визуальный эффект, ничего вредоносного.</p>
+
+        <div class="controls">
+            <button id="hackBtn" class="hack-btn">Запустить хакерский мод</button>
+            <button id="fakeDataBtn" class="hack-btn small">Генерировать лог</button>
+            <div style="margin-left:auto;color:var(--muted);font-size:13px">Версия UI — 0.1</div>
+        </div>
+
+        <div style="margin-top:16px;color:var(--muted);font-size:13px">Подсказка: кнопка — декоративный трюк для эффектной демонстрации интерфейса.</div>
+    </div>
+</div>
+
+<div id="overlay" class="overlay" role="dialog" aria-hidden="true">
+    <div class="terminal" role="document">
+        <div class="term-head">
+            <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <div style="flex:1;color:#9cffb0;font-weight:700">TERMINAL · [secure-shell]</div>
+            <div style="font-size:12px;color:var(--muted)">status: <span id="statusText">idle</span></div>
+        </div>
+        <div class="term-body" id="termBody">
+            <div class="log" id="log"></div>
+        </div>
+        <div class="term-footer">
+            <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+            <button id="closeBtn" class="hack-btn small">Закрыть</button>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
